@@ -1,0 +1,220 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: WebAPIPart2.spec.js >> Client App login
+- Location: tests\WebAPIPart2.spec.js:24:1
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - navigation [ref=e5]:
+    - generic [ref=e7]:
+      - link "Automation Automation Practice":
+        - /url: ""
+        - generic [ref=e8] [cursor=pointer]:
+          - heading "Automation" [level=3] [ref=e9]
+          - paragraph [ref=e10]: Automation Practice
+    - generic [ref=e12] [cursor=pointer]: 
+    - link "Get Shortlisted by Recruiters - Take QA Skill Assessments on TechSmartHire" [ref=e13] [cursor=pointer]:
+      - /url: https://techsmarthire.com/
+    - list [ref=e14]:
+      - listitem [ref=e15] [cursor=pointer]:
+        - button " HOME" [ref=e16]:
+          - generic [ref=e17]: 
+          - text: HOME
+      - listitem
+      - listitem [ref=e18] [cursor=pointer]:
+        - button " ORDERS" [ref=e19]:
+          - generic [ref=e20]: 
+          - text: ORDERS
+      - listitem [ref=e21] [cursor=pointer]:
+        - button " Cart" [ref=e22]:
+          - generic [ref=e23]: 
+          - text: Cart
+      - listitem [ref=e24] [cursor=pointer]:
+        - button "Sign Out" [ref=e25]:
+          - generic [ref=e26]: 
+          - text: Sign Out
+  - text:    
+  - generic [ref=e27]:
+    - paragraph [ref=e28]: Home | Search
+    - heading "Filters" [level=4] [ref=e30]
+    - generic [ref=e31]:
+      - textbox "search" [ref=e33]
+      - generic [ref=e34]:
+        - heading "Price Range" [level=6] [ref=e35]
+        - generic [ref=e36]:
+          - textbox "Min Price" [ref=e38]
+          - textbox "Max Price" [ref=e40]
+      - generic [ref=e41]:
+        - heading "Categories" [level=6] [ref=e42]
+        - generic [ref=e44]: 
+        - generic [ref=e45]:
+          - checkbox [ref=e46]
+          - generic [ref=e47]: fashion
+        - generic [ref=e48]:
+          - checkbox [ref=e49]
+          - generic [ref=e50]: electronics
+        - generic [ref=e51]:
+          - checkbox [ref=e52]
+          - generic [ref=e53]: household
+      - generic [ref=e54]:
+        - heading "Sub Categories" [level=6] [ref=e55]
+        - generic [ref=e57]: 
+        - generic [ref=e58]:
+          - checkbox [ref=e59]
+          - generic [ref=e60]: t-shirts
+        - generic [ref=e61]:
+          - checkbox [ref=e62]
+          - generic [ref=e63]: shirts
+        - generic [ref=e64]:
+          - checkbox [ref=e65]
+          - generic [ref=e66]: shoes
+        - generic [ref=e67]:
+          - checkbox [ref=e68]
+          - generic [ref=e69]: mobiles
+        - generic [ref=e70]:
+          - checkbox [ref=e71]
+          - generic [ref=e72]: laptops
+      - generic [ref=e73]:
+        - heading "Search For" [level=6] [ref=e74]
+        - generic [ref=e76]: 
+        - generic [ref=e77]:
+          - checkbox [ref=e78]
+          - generic [ref=e79]: men
+        - generic [ref=e80]:
+          - checkbox [ref=e81]
+          - generic [ref=e82]: women
+  - generic [ref=e83]:
+    - generic [ref=e84]:
+      - generic [ref=e85]:
+        - generic [ref=e86]: Showing 9 results |
+        - generic [ref=e87]: User can only see maximum 9 products on a page
+      - generic [ref=e88]:
+        - generic [ref=e90]:
+          - img [ref=e91]
+          - generic [ref=e92]:
+            - heading "ADIDAS ORIGINAL" [level=5] [ref=e93]
+            - generic [ref=e95]: $ 11500
+            - button "View" [ref=e96] [cursor=pointer]:
+              - generic [ref=e97]: 
+              - text: View
+            - button " Add To Cart" [ref=e98] [cursor=pointer]:
+              - generic [ref=e99]: 
+              - text: Add To Cart
+        - generic [ref=e101]:
+          - img [ref=e102]
+          - generic [ref=e103]:
+            - heading "ZARA COAT 3" [level=5] [ref=e104]
+            - generic [ref=e106]: $ 11500
+            - button "View" [ref=e107] [cursor=pointer]:
+              - generic [ref=e108]: 
+              - text: View
+            - button " Add To Cart" [ref=e109] [cursor=pointer]:
+              - generic [ref=e110]: 
+              - text: Add To Cart
+        - generic [ref=e112]:
+          - img [ref=e113]
+          - generic [ref=e114]:
+            - heading "iphone 13 pro" [level=5] [ref=e115]
+            - generic [ref=e117]: $ 55000
+            - button "View" [ref=e118] [cursor=pointer]:
+              - generic [ref=e119]: 
+              - text: View
+            - button " Add To Cart" [ref=e120] [cursor=pointer]:
+              - generic [ref=e121]: 
+              - text: Add To Cart
+        - generic [ref=e123]:
+          - img [ref=e124]
+          - generic [ref=e125]:
+            - heading "qwerty" [level=5] [ref=e126]
+            - generic [ref=e128]: $ 11500
+            - button "View" [ref=e129] [cursor=pointer]:
+              - generic [ref=e130]: 
+              - text: View
+            - button " Add To Cart" [ref=e131] [cursor=pointer]:
+              - generic [ref=e132]: 
+              - text: Add To Cart
+        - generic [ref=e134]:
+          - img [ref=e135]
+          - generic [ref=e136]:
+            - heading "car" [level=5] [ref=e137]
+            - generic [ref=e139]: $ 150000
+            - button "View" [ref=e140] [cursor=pointer]:
+              - generic [ref=e141]: 
+              - text: View
+            - button " Add To Cart" [ref=e142] [cursor=pointer]:
+              - generic [ref=e143]: 
+              - text: Add To Cart
+        - generic [ref=e145]:
+          - img [ref=e146]
+          - generic [ref=e147]:
+            - heading "iPhone QA Max" [level=5] [ref=e148]
+            - generic [ref=e150]: $ 98765
+            - button "View" [ref=e151] [cursor=pointer]:
+              - generic [ref=e152]: 
+              - text: View
+            - button " Add To Cart" [ref=e153] [cursor=pointer]:
+              - generic [ref=e154]: 
+              - text: Add To Cart
+        - generic [ref=e156]:
+          - img [ref=e157]
+          - generic [ref=e158]:
+            - 'heading "{{productName}}" [level=5] [ref=e159]'
+            - generic [ref=e161]: $ 115000
+            - button "View" [ref=e162] [cursor=pointer]:
+              - generic [ref=e163]: 
+              - text: View
+            - button " Add To Cart" [ref=e164] [cursor=pointer]:
+              - generic [ref=e165]: 
+              - text: Add To Cart
+        - generic [ref=e167]:
+          - img [ref=e168]
+          - generic [ref=e169]:
+            - heading "Laptop" [level=5] [ref=e170]
+            - generic [ref=e172]: $ 11500
+            - button "View" [ref=e173] [cursor=pointer]:
+              - generic [ref=e174]: 
+              - text: View
+            - button " Add To Cart" [ref=e175] [cursor=pointer]:
+              - generic [ref=e176]: 
+              - text: Add To Cart
+        - generic [ref=e178]:
+          - img [ref=e179]
+          - generic [ref=e180]:
+            - heading "Laptop" [level=5] [ref=e181]
+            - generic [ref=e183]: $ 11500
+            - button "View" [ref=e184] [cursor=pointer]:
+              - generic [ref=e185]: 
+              - text: View
+            - button " Add To Cart" [ref=e186] [cursor=pointer]:
+              - generic [ref=e187]: 
+              - text: Add To Cart
+    - list "Pagination" [ref=e192]:
+      - listitem [ref=e193]:
+        - text: «
+        - generic [ref=e194]:
+          - text: Previous
+          - generic [ref=e195]: page
+      - listitem [ref=e196]:
+        - generic [ref=e197]: You're on page
+        - text: "1"
+      - listitem [ref=e198]:
+        - generic [ref=e199]:
+          - text: Next
+          - generic [ref=e200]: page
+        - text: »
+  - generic [ref=e201]: Design and Developed By - Kunal Sharma
+```
